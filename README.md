@@ -94,3 +94,28 @@ This project is part of my growing Financial Data Analytics portfolio.
 Let us discuss how i can help your business make better data- driven decisions.
 . Email : awabolsynergyltd@gmail.com
 . GitHub: https//github.com/Hajia Bola Yusuff- Awari, ACA 
+
+PROJECT DASHBOARDS 
+1.  EXCEL DASHBOARD.png
+
+
+
+
+
+
+
+
+
+2. POWER BI Dashboard.png 
+
+
+
+
+
+
+
+
+2. Power BI Sales Performance Dashboard 
+
+
+
