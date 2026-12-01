@@ -1,4 +1,11 @@
 # Coffee-Shop-Sales-Performance-Analysis.
+
+<img width="486" height="294" alt="image" src="https://github.com/user-attachments/assets/472a96c5-ffd4-44b6-b010-4bc1ea25e2fb" />
+
+
+
+
+
 This Dataset is intended for exploring coffee shop sales performance, purchasing patterns, product popularity, revenue trends, and store - level performance.
 Writing
 COFFEE SHOP SALES PERFORMANCE ANALYSIS
