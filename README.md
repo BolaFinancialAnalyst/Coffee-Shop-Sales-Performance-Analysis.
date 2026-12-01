@@ -90,3 +90,6 @@ Tools: Microsoft Excel | Power Query | Power BI
 Professional Designation: ACA
 Let's connect and turn business data into meaningful decisions.
 This project is part of my growing Financial Data Analytics portfolio.
+Let us discuss how i can help your business make better data- driven decisions.
+. Email : awabolsynergyltd@gmail.com
+. GitHub: https//github.com/Hajia Bola Yusuff- Awari, ACA 
