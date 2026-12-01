@@ -115,7 +115,5 @@ PROJECT DASHBOARDS
 
 
 
-2. Power BI Sales Performance Dashboard 
-
 
 
