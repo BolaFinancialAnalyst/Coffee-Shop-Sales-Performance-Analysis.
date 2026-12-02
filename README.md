@@ -248,7 +248,7 @@ I welcome opportunities to collaborate with businesses and organisations that ne
 
 
 PROJECT DASHBOARD
-1.  Excel-Dashboard.png
+1. Excel-Dashboard.png
 
 
 
