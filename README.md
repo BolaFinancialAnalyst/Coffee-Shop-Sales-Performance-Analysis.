@@ -233,7 +233,7 @@ I am passionate about helping businesses understand their numbers, monitor perfo
 
 **LinkedIn:** Add your LinkedIn profile link here.
 
-**Email:** Add your professional email address here.
+**Email:** awabolsynergyltd@gmail.com
 
 ---
 
