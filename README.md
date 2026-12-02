@@ -96,17 +96,12 @@ Let us discuss how i can help your business make better data- driven decisions.
 . GitHub: https//github.com/Hajia Bola Yusuff- Awari, ACA 
 
 PROJECT DASHBOARDS 
-1.  EXCEL DASHBOARD.png
+1.  Excel-Dashboard.png
 
 
-
-
-
-
-
-
-
-2. POWER BI Dashboard.png 
+2. Power-BI-Dashboard.png
+   
+   
 
 
 
