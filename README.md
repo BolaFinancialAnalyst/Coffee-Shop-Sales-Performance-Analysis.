@@ -1,6 +1,4 @@
-# Coffee-Shop-Sales-Performance-Analysis.
-
-# COFFEE SHOP SALES PERFORMANCE ANALYSIS
+# COFFEE SHOP SALES PERFORMANCE ANALYSIS.
 
 ### A Data Analytics Project Using Microsoft Excel and Power BI
 
